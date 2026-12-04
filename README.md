@@ -39,11 +39,11 @@
 
 ## おつりマスター
 
-- 入口: [`common-pages/otsuri-master/index.html`](https://yaeok.github.io/common-pages/otsuri-master/)
-- プライバシーポリシー: [`common-pages/otsuri-master/privacy-policy.html`](https://yaeok.github.io/common-pages/otsuri-master/privacy-policy.html)
-- 利用規約: [`common-pages/otsuri-master/terms.html`](https://yaeok.github.io/common-pages/otsuri-master/terms.html)
-- サポート: [`common-pages/otsuri-master/support.html`](https://yaeok.github.io/common-pages/otsuri-master/support.html)
-- 改善要望・不具合報告: [`common-pages/otsuri-master/feedback.html`](https://yaeok.github.io/common-pages/otsuri-master/feedback.html)
+- 入口: [`common-pages/otsuri-master/index.html`](https://yaeok.github.io/otsuri-master/)
+- プライバシーポリシー: [`common-pages/otsuri-master/privacy-policy.html`](https://yaeok.github.io/otsuri-master/privacy-policy.html)
+- 利用規約: [`common-pages/otsuri-master/terms.html`](https://yaeok.github.io/otsuri-master/terms.html)
+- サポート: [`common-pages/otsuri-master/support.html`](https://yaeok.github.io/otsuri-master/support.html)
+- 改善要望・不具合報告: [`common-pages/otsuri-master/feedback.html`](https://yaeok.github.io/otsuri-master/feedback.html)
 
 ## アストロラッシュ
 

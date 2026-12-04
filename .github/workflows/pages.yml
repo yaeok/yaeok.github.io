@@ -52,6 +52,8 @@ jobs:
             i-did-it.html i-did-it-*.html
       - name: Publish Hirameki Orbit at its dedicated URL
         run: cp -R common-pages/hirameki-orbit hirameki-orbit
+      - name: Publish Otsuri Master at its dedicated URL
+        run: cp -R common-pages/otsuri-master otsuri-master
       - name: Upload site
         uses: actions/upload-pages-artifact@v4
         with:
