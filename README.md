@@ -2,7 +2,7 @@
 
 ## 単価ノート
 
-[アプリ案内](common-pages/tanka-note/index.html) ／ [サポート](https://yaeok.github.io/common-pages/tanka-note/support.html) ／ [プライバシーポリシー](https://yaeok.github.io/common-pages/tanka-note/privacy-policy.html)
+[アプリ案内](common-pages/tanka-note/index.html) ／ [サポート](https://yaeok.github.io/tanka-note/support.html) ／ [プライバシーポリシー](https://yaeok.github.io/tanka-note/privacy-policy.html)
 
 ## I did it
 
