@@ -57,3 +57,11 @@
 - 利用条件　[common-pages/hirameki-orbit/terms.html](https://yaeok.github.io/hirameki-orbit/terms.html)
 - 不具合・ご要望　[common-pages/hirameki-orbit/support.html#feedback](https://yaeok.github.io/hirameki-orbit/support.html#feedback)
 - ランキング記録の削除相談　[common-pages/hirameki-orbit/support.html#deletion](https://yaeok.github.io/hirameki-orbit/support.html#deletion)
+
+## 問いノート（toi-note）
+
+原本は `common-pages/toi-note/` にあります。
+
+- [サポート・お問い合わせ](https://yaeok.github.io/toi-note/support.html)
+- [プライバシーポリシー](https://yaeok.github.io/toi-note/privacy-policy.html)
+- [利用規約](https://yaeok.github.io/toi-note/terms.html)
