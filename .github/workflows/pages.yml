@@ -56,6 +56,8 @@ jobs:
         run: cp -R common-pages/otsuri-master otsuri-master
       - name: Publish Tanka Note at its dedicated URL
         run: cp -R common-pages/tanka-note tanka-note
+      - name: Publish Toi Note at its dedicated URL
+        run: cp -R common-pages/toi-note toi-note
       - name: Upload site
         uses: actions/upload-pages-artifact@v4
         with:
