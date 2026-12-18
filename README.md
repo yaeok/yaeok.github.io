@@ -51,12 +51,14 @@
 
 ## アストロラッシュ
 
-- 遊び方とサポート　[common-pages/hirameki-orbit/index.html](https://yaeok.github.io/hirameki-orbit/index.html)
+- 紹介ページ（LP・マーケティングURL）　[common-pages/hirameki-orbit/index.html](https://yaeok.github.io/hirameki-orbit/index.html)
 - プライバシーポリシー　[common-pages/hirameki-orbit/privacy-policy.html](https://yaeok.github.io/hirameki-orbit/privacy-policy.html)
 - サポート・お問い合わせ　[common-pages/hirameki-orbit/support.html](https://yaeok.github.io/hirameki-orbit/support.html)
-- 利用条件　[common-pages/hirameki-orbit/terms.html](https://yaeok.github.io/hirameki-orbit/terms.html)
+- 利用規約　[common-pages/hirameki-orbit/terms.html](https://yaeok.github.io/hirameki-orbit/terms.html)
 - 不具合・ご要望　[common-pages/hirameki-orbit/support.html#feedback](https://yaeok.github.io/hirameki-orbit/support.html#feedback)
-- ランキング記録の削除相談　[common-pages/hirameki-orbit/support.html#deletion](https://yaeok.github.io/hirameki-orbit/support.html#deletion)
+- 記録の削除の相談　[common-pages/hirameki-orbit/support.html#deletion](https://yaeok.github.io/hirameki-orbit/support.html#deletion)
+
+アストロラッシュのページの見出しは、アプリと同じ DotGothic16（OFL、`fonts/OFL.txt`）を見出しの文字だけに絞った `fonts/dotgothic16-subset.woff2` で表示しています。見出しの文字を変えたら、`pyftsubset` でサブセットを作り直してください（手順はアプリのリポジトリ `docs/specs/site-lp-legal.md`）。`questions-v1.json` はアプリが起動時に取得するので、場所と名前を変えないでください。
 
 ## 問いノート（toi-note）
 
