@@ -148,7 +148,8 @@ section.block { padding: clamp(3rem, 8vw, 5.5rem) 0; }
 .feature ul li { margin: .2rem 0; }
 .feature ul li::marker { content: "★ "; color: var(--gold); font-size: .85em; }
 
-/* 13の航路 */
+/* 23の航路 */
+.route-system { margin: 1.4rem 0 0; font-size: 1.05rem; color: var(--ice-soft); }
 .route { list-style: none; padding: 0; margin: 1.2rem 0 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(10.5rem, 1fr)); gap: .6rem; counter-reset: planet; }
 .route li {
   counter-increment: planet; display: flex; align-items: center; gap: .6rem;
