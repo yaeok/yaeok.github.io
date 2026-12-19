@@ -114,3 +114,11 @@
 - 使い方 [`common-pages/zenisprint/index.html`](https://yaeok.github.io/common-pages/zenisprint/index.html)
 - サポート [`common-pages/zenisprint/support.html`](https://yaeok.github.io/common-pages/zenisprint/support.html)
 - プライバシー [`common-pages/zenisprint/privacy-policy.html`](https://yaeok.github.io/common-pages/zenisprint/privacy-policy.html)
+
+## 一閃 道場破り
+
+- [ゲーム紹介](common-pages/issen-kendo/index.html) ・ [公式サイト](https://yaeok.github.io/common-pages/issen-kendo/)
+- [遊び方とサポート](common-pages/issen-kendo/support.html) ・ [公開ページ](https://yaeok.github.io/common-pages/issen-kendo/support.html)
+- [プライバシーポリシー](common-pages/issen-kendo/privacy-policy.html) ・ [公開ページ](https://yaeok.github.io/common-pages/issen-kendo/privacy-policy.html)
+- [利用規約](common-pages/issen-kendo/terms.html) ・ [公開ページ](https://yaeok.github.io/common-pages/issen-kendo/terms.html)
+- [お問い合わせ](common-pages/issen-kendo/feedback.html) ・ [公開ページ](https://yaeok.github.io/common-pages/issen-kendo/feedback.html)
