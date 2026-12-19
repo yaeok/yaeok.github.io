@@ -62,6 +62,8 @@ jobs:
             test ! -e "$slug"
             cp -R "common-pages/$slug" "$slug"
           done
+      - name: Publish Issen at its dedicated URL
+        run: cp -R common-pages/issen-kendo issen-kendo
       - name: Upload site
         uses: actions/upload-pages-artifact@v4
         with:
