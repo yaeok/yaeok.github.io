@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>アストロラッシュ｜計算で敵を撃ち落とす、宇宙の算数RPG</title>
-<meta name="description" content="正解するたびにビームが命中！たし算から割合・速さ・仕事算まで、13の惑星・65ステージをめぐる宇宙シューティング型の計算RPG。解き方つきの練習、全国共通の「毎日1問」、ふりがなにも対応。ログイン不要・オフラインでも遊べます。">
+<meta name="description" content="正解するたびにビームが命中！たし算・九九から割合・速さ、中学の方程式まで、23の惑星・115ステージをめぐる宇宙シューティング型の計算RPG。解き方つきの練習、全国共通の「毎日1問」、ふりがなにも対応。ログイン不要・オフラインでも遊べます。">
 <meta name="theme-color" content="#070f24">
 <meta name="apple-itunes-app" content="app-id=6839540250">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="アストロラッシュ">
 <meta property="og:title" content="アストロラッシュ｜計算で敵を撃ち落とす、宇宙の算数RPG">
-<meta property="og:description" content="正解するたびにビームが命中。13の惑星・65ステージで、たし算から割合・速さまで。ログイン不要・オフラインでも遊べます。">
+<meta property="og:description" content="正解するたびにビームが命中。23の惑星・115ステージで、たし算から中学の方程式まで。ログイン不要・オフラインでも遊べます。">
 <meta property="og:url" content="https://yaeok.github.io/hirameki-orbit/">
 <meta property="og:image" content="https://yaeok.github.io/hirameki-orbit/images/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -40,7 +40,7 @@
         <img class="hero-icon" src="images/icon.jpg" alt="アストロラッシュのアイコン" width="76" height="76">
         <p class="eyebrow" style="margin-top:1.2rem">宇宙シューティング × 計算RPG</p>
         <h1>計算で、<br><span class="gold">宇宙を灯せ。</span></h1>
-        <p class="lead">数字の問題に正解するたびに、あなたの船からビームが飛ぶ。たし算から割合・速さ・仕事算まで、光を失った13の惑星をひとつずつ灯し直していく冒険です。</p>
+        <p class="lead">数字の問題に正解するたびに、あなたの船からビームが飛ぶ。たし算・九九から割合・速さ、中学の方程式まで、光を失った23の惑星をひとつずつ灯し直していく冒険です。</p>
         <p style="margin:1.6rem 0 0">
           <a class="store" href="https://apps.apple.com/jp/app/id6839540250">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2c3.6 2.3 5.4 5.6 5.4 9.6 0 1.3-.2 2.6-.6 3.8l2.4 2.6-3.2 1.4-1.2-1.9h-5.6l-1.2 1.9-3.2-1.4 2.4-2.6c-.4-1.2-.6-2.5-.6-3.8C6.6 7.6 8.4 4.3 12 2Zm0 6.2a1.9 1.9 0 1 0 0 3.8 1.9 1.9 0 0 0 0-3.8ZM10.4 19h3.2L12 22.4 10.4 19Z"/></svg>
@@ -154,15 +154,23 @@
     <div class="wrap">
       <div class="panel">
         <p class="eyebrow">ROUTE</p>
-        <h2 id="route">13の惑星でめぐる、計算の航路</h2>
-        <p class="muted" style="margin:0">小学生の算数から、大人の頭の体操、SPIの非言語対策まで。</p>
+        <h2 id="route">23の惑星でめぐる、計算の航路</h2>
+        <p class="muted" style="margin:0">小学生の算数から、積み木や展開図の頭の体操、中学の数学、SPIの非言語対策まで。算数が得意なら、3分の実力診断で先の惑星から始められます。</p>
+        <h3 class="route-system">小学校の星系</h3>
         <ol class="route">
           <li>たし算</li>
+          <li>ひき算</li>
+          <li>2けたの計算</li>
+          <li>九九</li>
+          <li>積み木の数</li>
           <li>数列</li>
           <li>おつり</li>
-          <li>虫食い算</li>
-          <li>時刻</li>
+          <li>時刻と時間</li>
+          <li>暗号・置き換え</li>
+          <li>わり算</li>
           <li>かけ算とひき算</li>
+          <li>展開図</li>
+          <li>虫食い算</li>
           <li>平均</li>
           <li>割合</li>
           <li>速さ</li>
@@ -170,6 +178,12 @@
           <li>連続割引</li>
           <li>仕事算</li>
           <li class="last">試練の環（総合）</li>
+        </ol>
+        <h3 class="route-system">中学の星系</h3>
+        <ol class="route" style="counter-reset: planet 20">
+          <li>正負の数</li>
+          <li>文字式の値</li>
+          <li>一次方程式</li>
         </ol>
       </div>
     </div>
@@ -195,7 +209,7 @@
       <p class="eyebrow">Q&amp;A</p>
       <h2 id="qa">よくある質問</h2>
       <details><summary>無料で遊べますか？</summary><div><p>はい。ダウンロードも遊ぶのも無料です。毎日の初回の出撃は無料で、同じ日の2回目以降は動画広告を最後まで見ると出撃できます。アプリ内課金はありません。</p></div></details>
-      <details><summary>何歳から遊べますか？</summary><div><p>たし算から始まるので、小学生のお子さまから楽しめます。後半の割合・速さ・仕事算は、中学受験やSPIの非言語対策をしたい大人にも手ごたえがあります。漢字が読みにくい場合は、ふりがなをオンにしてください。</p></div></details>
+      <details><summary>何歳から遊べますか？</summary><div><p>たし算から始まるので、小学生のお子さまから楽しめます。後半の割合・速さ・仕事算や、中学の星系の正負の数・文字式・一次方程式は、中学生や、中学受験・SPIの非言語対策をしたい大人にも手ごたえがあります。算数が得意なら、3分の実力診断で先の惑星から始められます。漢字が読みにくい場合は、ふりがなをオンにしてください。</p></div></details>
       <details><summary>対応している端末は？</summary><div><p>App Store で配信している iPhone・iPad 版です。</p></div></details>
       <details><summary>困ったときは？</summary><div><p><a href="support.html">サポートページ</a>に、よくある質問とお問い合わせ先をまとめています。</p></div></details>
     </div>
