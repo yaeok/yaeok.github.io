@@ -118,8 +118,8 @@
 
 ## 一閃 道場破り
 
-- [ゲーム紹介](common-pages/issen-kendo/index.html) ・ [公式サイト](https://yaeok.github.io/common-pages/issen-kendo/)
-- [遊び方とサポート](common-pages/issen-kendo/support.html) ・ [公開ページ](https://yaeok.github.io/common-pages/issen-kendo/support.html)
-- [プライバシーポリシー](common-pages/issen-kendo/privacy-policy.html) ・ [公開ページ](https://yaeok.github.io/common-pages/issen-kendo/privacy-policy.html)
-- [利用規約](common-pages/issen-kendo/terms.html) ・ [公開ページ](https://yaeok.github.io/common-pages/issen-kendo/terms.html)
-- [お問い合わせ](common-pages/issen-kendo/feedback.html) ・ [公開ページ](https://yaeok.github.io/common-pages/issen-kendo/feedback.html)
+- [ゲーム紹介](common-pages/issen-kendo/index.html) ・ [公式サイト](https://yaeok.github.io/issen-kendo/)
+- [遊び方とサポート](common-pages/issen-kendo/support.html) ・ [公開ページ](https://yaeok.github.io/issen-kendo/support.html)
+- [プライバシーポリシー](common-pages/issen-kendo/privacy-policy.html) ・ [公開ページ](https://yaeok.github.io/issen-kendo/privacy-policy.html)
+- [利用規約](common-pages/issen-kendo/terms.html) ・ [公開ページ](https://yaeok.github.io/issen-kendo/terms.html)
+- [お問い合わせ](common-pages/issen-kendo/feedback.html) ・ [公開ページ](https://yaeok.github.io/issen-kendo/feedback.html)
