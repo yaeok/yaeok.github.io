@@ -56,6 +56,12 @@ jobs:
         run: cp -R common-pages/tanka-note tanka-note
       - name: Publish Toi Note at its dedicated URL
         run: cp -R common-pages/toi-note toi-note
+      - name: Publish the iPhone collection at dedicated URLs
+        run: |
+          for slug in azuchicho kaimonoatelier ticketkana yomitabi hitokotoori sushicounter asaotomo zenisprint; do
+            test ! -e "$slug"
+            cp -R "common-pages/$slug" "$slug"
+          done
       - name: Upload site
         uses: actions/upload-pages-artifact@v4
         with:

@@ -67,53 +67,54 @@
 - [サポート・お問い合わせ](https://yaeok.github.io/toi-note/support.html)
 - [プライバシーポリシー](https://yaeok.github.io/toi-note/privacy-policy.html)
 - [利用規約](https://yaeok.github.io/toi-note/terms.html)
+
 ## この人何やった？
 
-- 使い方 [`common-pages/azuchicho/index.html`](https://yaeok.github.io/common-pages/azuchicho/index.html)
-- サポート [`common-pages/azuchicho/support.html`](https://yaeok.github.io/common-pages/azuchicho/support.html)
-- プライバシー [`common-pages/azuchicho/privacy-policy.html`](https://yaeok.github.io/common-pages/azuchicho/privacy-policy.html)
+- 使い方 [`common-pages/azuchicho/index.html`](https://yaeok.github.io/azuchicho/index.html)
+- サポート [`common-pages/azuchicho/support.html`](https://yaeok.github.io/azuchicho/support.html)
+- プライバシー [`common-pages/azuchicho/privacy-policy.html`](https://yaeok.github.io/azuchicho/privacy-policy.html)
 
 ## きっぷやさん
 
-- 使い方 [`common-pages/kaimonoatelier/index.html`](https://yaeok.github.io/common-pages/kaimonoatelier/index.html)
-- サポート [`common-pages/kaimonoatelier/support.html`](https://yaeok.github.io/common-pages/kaimonoatelier/support.html)
-- プライバシー [`common-pages/kaimonoatelier/privacy-policy.html`](https://yaeok.github.io/common-pages/kaimonoatelier/privacy-policy.html)
+- 使い方 [`common-pages/kaimonoatelier/index.html`](https://yaeok.github.io/kaimonoatelier/index.html)
+- サポート [`common-pages/kaimonoatelier/support.html`](https://yaeok.github.io/kaimonoatelier/support.html)
+- プライバシー [`common-pages/kaimonoatelier/privacy-policy.html`](https://yaeok.github.io/kaimonoatelier/privacy-policy.html)
 
 ## Ticket Kana
 
-- Overview [`common-pages/ticketkana/index.html`](https://yaeok.github.io/common-pages/ticketkana/index.html)
-- Support [`common-pages/ticketkana/support.html`](https://yaeok.github.io/common-pages/ticketkana/support.html)
-- Privacy [`common-pages/ticketkana/privacy-policy.html`](https://yaeok.github.io/common-pages/ticketkana/privacy-policy.html)
+- Overview [`common-pages/ticketkana/index.html`](https://yaeok.github.io/ticketkana/index.html)
+- Support [`common-pages/ticketkana/support.html`](https://yaeok.github.io/ticketkana/support.html)
+- Privacy [`common-pages/ticketkana/privacy-policy.html`](https://yaeok.github.io/ticketkana/privacy-policy.html)
 
 ## 沖縄よみ旅
 
-- 使い方 [`common-pages/yomitabi/index.html`](https://yaeok.github.io/common-pages/yomitabi/index.html)
-- サポート [`common-pages/yomitabi/support.html`](https://yaeok.github.io/common-pages/yomitabi/support.html)
-- プライバシー [`common-pages/yomitabi/privacy-policy.html`](https://yaeok.github.io/common-pages/yomitabi/privacy-policy.html)
+- 使い方 [`common-pages/yomitabi/index.html`](https://yaeok.github.io/yomitabi/index.html)
+- サポート [`common-pages/yomitabi/support.html`](https://yaeok.github.io/yomitabi/support.html)
+- プライバシー [`common-pages/yomitabi/privacy-policy.html`](https://yaeok.github.io/yomitabi/privacy-policy.html)
 
 ## ひとこと織り
 
-- 使い方 [`common-pages/hitokotoori/index.html`](https://yaeok.github.io/common-pages/hitokotoori/index.html)
-- サポート [`common-pages/hitokotoori/support.html`](https://yaeok.github.io/common-pages/hitokotoori/support.html)
-- プライバシー [`common-pages/hitokotoori/privacy-policy.html`](https://yaeok.github.io/common-pages/hitokotoori/privacy-policy.html)
+- 使い方 [`common-pages/hitokotoori/index.html`](https://yaeok.github.io/hitokotoori/index.html)
+- サポート [`common-pages/hitokotoori/support.html`](https://yaeok.github.io/hitokotoori/support.html)
+- プライバシー [`common-pages/hitokotoori/privacy-policy.html`](https://yaeok.github.io/hitokotoori/privacy-policy.html)
 
 ## Sushi Script
 
-- Overview [`common-pages/sushicounter/index.html`](https://yaeok.github.io/common-pages/sushicounter/index.html)
-- Support [`common-pages/sushicounter/support.html`](https://yaeok.github.io/common-pages/sushicounter/support.html)
-- Privacy [`common-pages/sushicounter/privacy-policy.html`](https://yaeok.github.io/common-pages/sushicounter/privacy-policy.html)
+- Overview [`common-pages/sushicounter/index.html`](https://yaeok.github.io/sushicounter/index.html)
+- Support [`common-pages/sushicounter/support.html`](https://yaeok.github.io/sushicounter/support.html)
+- Privacy [`common-pages/sushicounter/privacy-policy.html`](https://yaeok.github.io/sushicounter/privacy-policy.html)
 
 ## あさのおとも
 
-- 使い方 [`common-pages/asaotomo/index.html`](https://yaeok.github.io/common-pages/asaotomo/index.html)
-- サポート [`common-pages/asaotomo/support.html`](https://yaeok.github.io/common-pages/asaotomo/support.html)
-- プライバシー [`common-pages/asaotomo/privacy-policy.html`](https://yaeok.github.io/common-pages/asaotomo/privacy-policy.html)
+- 使い方 [`common-pages/asaotomo/index.html`](https://yaeok.github.io/asaotomo/index.html)
+- サポート [`common-pages/asaotomo/support.html`](https://yaeok.github.io/asaotomo/support.html)
+- プライバシー [`common-pages/asaotomo/privacy-policy.html`](https://yaeok.github.io/asaotomo/privacy-policy.html)
 
 ## ゼニスプリント
 
-- 使い方 [`common-pages/zenisprint/index.html`](https://yaeok.github.io/common-pages/zenisprint/index.html)
-- サポート [`common-pages/zenisprint/support.html`](https://yaeok.github.io/common-pages/zenisprint/support.html)
-- プライバシー [`common-pages/zenisprint/privacy-policy.html`](https://yaeok.github.io/common-pages/zenisprint/privacy-policy.html)
+- 使い方 [`common-pages/zenisprint/index.html`](https://yaeok.github.io/zenisprint/index.html)
+- サポート [`common-pages/zenisprint/support.html`](https://yaeok.github.io/zenisprint/support.html)
+- プライバシー [`common-pages/zenisprint/privacy-policy.html`](https://yaeok.github.io/zenisprint/privacy-policy.html)
 
 ## 一閃 道場破り
 
