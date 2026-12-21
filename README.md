@@ -4,14 +4,15 @@
 
 [アプリ案内](common-pages/tanka-note/index.html) ／ [サポート](https://yaeok.github.io/tanka-note/support.html) ／ [プライバシーポリシー](https://yaeok.github.io/tanka-note/privacy-policy.html)
 
-## I did it
+## できカ（i-did-it）
 
-- トップ: https://yaeok.github.io/common-pages/i-did-it/
-- プライバシーポリシー: https://yaeok.github.io/common-pages/i-did-it/privacy-policy.html
-- 利用規約: https://yaeok.github.io/common-pages/i-did-it/terms.html
-- サポート: https://yaeok.github.io/common-pages/i-did-it/support.html
-- 要望・不具合: https://yaeok.github.io/common-pages/i-did-it/feedback.html
-- データ削除: https://yaeok.github.io/common-pages/i-did-it/data-deletion.html
+- アプリ案内 [`common-pages/i-did-it/index.html`](https://yaeok.github.io/common-pages/i-did-it/)
+- プライバシーポリシー [`common-pages/i-did-it/privacy-policy.html`](https://yaeok.github.io/common-pages/i-did-it/privacy-policy.html)
+- 利用規約 [`common-pages/i-did-it/terms.html`](https://yaeok.github.io/common-pages/i-did-it/terms.html)
+- サポート [`common-pages/i-did-it/support.html`](https://yaeok.github.io/common-pages/i-did-it/support.html)
+- 要望・不具合 [`common-pages/i-did-it/feedback.html`](https://yaeok.github.io/common-pages/i-did-it/feedback.html)
+- データ削除 [`common-pages/i-did-it/data-deletion.html`](https://yaeok.github.io/common-pages/i-did-it/data-deletion.html)
+- 家族招待 [`common-pages/i-did-it/invite/index.html`](https://yaeok.github.io/common-pages/i-did-it/invite/)
 
 個人開発アプリ向けのプライバシーポリシー、利用規約、サポートページを公開するGitHub Pagesリポジトリです。
 

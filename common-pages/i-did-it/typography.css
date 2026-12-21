@@ -7,13 +7,13 @@
 
 .hero h1 span {
   display: block;
-  white-space: nowrap;
+  line-break: strict;
 }
 
 .lead {
   font-size: clamp(1.05rem, 1.7vw, 1.22rem);
   line-break: strict;
-  word-break: keep-all;
+  word-break: normal;
   text-wrap: pretty;
 }
 
@@ -22,3 +22,15 @@
     font-size: clamp(2rem, 10vw, 2.5rem);
   }
 }
+
+.hero h1 {color:#164d40;line-height:1.22}
+.sample {width:min(84%,21rem);margin:0 auto;aspect-ratio: 256 / 358;overflow:hidden;
+  transform:rotate(3deg);box-shadow:0 22px 50px #264d432b;border-radius:3% / 2%}
+.sample img {width:117.2%;height:auto;max-width:none;display:block;transform:translate(-7.33%,-37.3%)}
+@media (max-width: 760px) {
+  .hero {padding-top:.5rem}
+  .hero-copy p {text-wrap:pretty}
+  .hero-copy .actions {margin-top:1rem}
+  .sample {width:min(78%,18rem)}
+}
+@media (prefers-reduced-motion: reduce) {.sample {transform:none}}
