@@ -6,13 +6,15 @@
 
 ## できカ（i-did-it）
 
-- アプリ案内 [`common-pages/i-did-it/index.html`](https://yaeok.github.io/common-pages/i-did-it/)
-- プライバシーポリシー [`common-pages/i-did-it/privacy-policy.html`](https://yaeok.github.io/common-pages/i-did-it/privacy-policy.html)
-- 利用規約 [`common-pages/i-did-it/terms.html`](https://yaeok.github.io/common-pages/i-did-it/terms.html)
-- サポート [`common-pages/i-did-it/support.html`](https://yaeok.github.io/common-pages/i-did-it/support.html)
-- 要望・不具合 [`common-pages/i-did-it/feedback.html`](https://yaeok.github.io/common-pages/i-did-it/feedback.html)
-- データ削除 [`common-pages/i-did-it/data-deletion.html`](https://yaeok.github.io/common-pages/i-did-it/data-deletion.html)
-- 家族招待 [`common-pages/i-did-it/invite/index.html`](https://yaeok.github.io/common-pages/i-did-it/invite/)
+ソースは [common-pages/i-did-it/](common-pages/i-did-it/) に集約しています。公開時は別プロジェクトとパスが重なるため、Pagesワークフローが生成する既存のURLを使用します。
+
+- アプリ案内 [`common-pages/i-did-it/index.html`](https://yaeok.github.io/i-did-it.html)
+- プライバシーポリシー [`common-pages/i-did-it/privacy-policy.html`](https://yaeok.github.io/i-did-it-privacy-policy.html)
+- 利用規約 [`common-pages/i-did-it/terms.html`](https://yaeok.github.io/i-did-it-terms.html)
+- サポート [`common-pages/i-did-it/support.html`](https://yaeok.github.io/i-did-it-support.html)
+- 要望・不具合 [`common-pages/i-did-it/feedback.html`](https://yaeok.github.io/i-did-it-feedback.html)
+- データ削除 [`common-pages/i-did-it/data-deletion.html`](https://yaeok.github.io/i-did-it-data-deletion.html)
+- 家族招待 [`common-pages/i-did-it/invite/index.html`](https://yaeok.github.io/i-did-it-invite.html)
 
 個人開発アプリ向けのプライバシーポリシー、利用規約、サポートページを公開するGitHub Pagesリポジトリです。
 
