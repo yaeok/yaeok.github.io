@@ -126,3 +126,8 @@
 - [プライバシーポリシー](common-pages/issen-kendo/privacy-policy.html) ・ [公開ページ](https://yaeok.github.io/issen-kendo/privacy-policy.html)
 - [利用規約](common-pages/issen-kendo/terms.html) ・ [公開ページ](https://yaeok.github.io/issen-kendo/terms.html)
 - [お問い合わせ](common-pages/issen-kendo/feedback.html) ・ [公開ページ](https://yaeok.github.io/issen-kendo/feedback.html)
+
+## わたしも番付
+
+- サポート: [`common-pages/watashimo-banzuke/support.html`](https://yaeok.github.io/common-pages/watashimo-banzuke/support.html)
+- プライバシーポリシー: [`common-pages/watashimo-banzuke/privacy-policy.html`](https://yaeok.github.io/common-pages/watashimo-banzuke/privacy-policy.html)
