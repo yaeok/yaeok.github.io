@@ -4,14 +4,17 @@
 
 [アプリ案内](common-pages/tanka-note/index.html) ／ [サポート](https://yaeok.github.io/tanka-note/support.html) ／ [プライバシーポリシー](https://yaeok.github.io/tanka-note/privacy-policy.html)
 
-## I did it
+## できカ（i-did-it）
 
-- トップ: https://yaeok.github.io/common-pages/i-did-it/
-- プライバシーポリシー: https://yaeok.github.io/common-pages/i-did-it/privacy-policy.html
-- 利用規約: https://yaeok.github.io/common-pages/i-did-it/terms.html
-- サポート: https://yaeok.github.io/common-pages/i-did-it/support.html
-- 要望・不具合: https://yaeok.github.io/common-pages/i-did-it/feedback.html
-- データ削除: https://yaeok.github.io/common-pages/i-did-it/data-deletion.html
+ソースは [common-pages/i-did-it/](common-pages/i-did-it/) に集約しています。公開時は別プロジェクトとパスが重なるため、Pagesワークフローが生成する既存のURLを使用します。
+
+- アプリ案内 [`common-pages/i-did-it/index.html`](https://yaeok.github.io/i-did-it.html)
+- プライバシーポリシー [`common-pages/i-did-it/privacy-policy.html`](https://yaeok.github.io/i-did-it-privacy-policy.html)
+- 利用規約 [`common-pages/i-did-it/terms.html`](https://yaeok.github.io/i-did-it-terms.html)
+- サポート [`common-pages/i-did-it/support.html`](https://yaeok.github.io/i-did-it-support.html)
+- 要望・不具合 [`common-pages/i-did-it/feedback.html`](https://yaeok.github.io/i-did-it-feedback.html)
+- データ削除 [`common-pages/i-did-it/data-deletion.html`](https://yaeok.github.io/i-did-it-data-deletion.html)
+- 家族招待 [`common-pages/i-did-it/invite/index.html`](https://yaeok.github.io/i-did-it-invite.html)
 
 個人開発アプリ向けのプライバシーポリシー、利用規約、サポートページを公開するGitHub Pagesリポジトリです。
 
@@ -67,3 +70,59 @@
 - [サポート・お問い合わせ](https://yaeok.github.io/toi-note/support.html)
 - [プライバシーポリシー](https://yaeok.github.io/toi-note/privacy-policy.html)
 - [利用規約](https://yaeok.github.io/toi-note/terms.html)
+
+## この人何やった？
+
+- 使い方 [`common-pages/azuchicho/index.html`](https://yaeok.github.io/azuchicho/index.html)
+- サポート [`common-pages/azuchicho/support.html`](https://yaeok.github.io/azuchicho/support.html)
+- プライバシー [`common-pages/azuchicho/privacy-policy.html`](https://yaeok.github.io/azuchicho/privacy-policy.html)
+
+## きっぷやさん
+
+- 使い方 [`common-pages/kaimonoatelier/index.html`](https://yaeok.github.io/kaimonoatelier/index.html)
+- サポート [`common-pages/kaimonoatelier/support.html`](https://yaeok.github.io/kaimonoatelier/support.html)
+- プライバシー [`common-pages/kaimonoatelier/privacy-policy.html`](https://yaeok.github.io/kaimonoatelier/privacy-policy.html)
+
+## Ticket Kana
+
+- Overview [`common-pages/ticketkana/index.html`](https://yaeok.github.io/ticketkana/index.html)
+- Support [`common-pages/ticketkana/support.html`](https://yaeok.github.io/ticketkana/support.html)
+- Privacy [`common-pages/ticketkana/privacy-policy.html`](https://yaeok.github.io/ticketkana/privacy-policy.html)
+
+## 沖縄よみ旅
+
+- 使い方 [`common-pages/yomitabi/index.html`](https://yaeok.github.io/yomitabi/index.html)
+- サポート [`common-pages/yomitabi/support.html`](https://yaeok.github.io/yomitabi/support.html)
+- プライバシー [`common-pages/yomitabi/privacy-policy.html`](https://yaeok.github.io/yomitabi/privacy-policy.html)
+
+## ひとこと織り
+
+- 使い方 [`common-pages/hitokotoori/index.html`](https://yaeok.github.io/hitokotoori/index.html)
+- サポート [`common-pages/hitokotoori/support.html`](https://yaeok.github.io/hitokotoori/support.html)
+- プライバシー [`common-pages/hitokotoori/privacy-policy.html`](https://yaeok.github.io/hitokotoori/privacy-policy.html)
+
+## Sushi Script
+
+- Overview [`common-pages/sushicounter/index.html`](https://yaeok.github.io/sushicounter/index.html)
+- Support [`common-pages/sushicounter/support.html`](https://yaeok.github.io/sushicounter/support.html)
+- Privacy [`common-pages/sushicounter/privacy-policy.html`](https://yaeok.github.io/sushicounter/privacy-policy.html)
+
+## あさのおとも
+
+- 使い方 [`common-pages/asaotomo/index.html`](https://yaeok.github.io/asaotomo/index.html)
+- サポート [`common-pages/asaotomo/support.html`](https://yaeok.github.io/asaotomo/support.html)
+- プライバシー [`common-pages/asaotomo/privacy-policy.html`](https://yaeok.github.io/asaotomo/privacy-policy.html)
+
+## ゼニスプリント
+
+- 使い方 [`common-pages/zenisprint/index.html`](https://yaeok.github.io/zenisprint/index.html)
+- サポート [`common-pages/zenisprint/support.html`](https://yaeok.github.io/zenisprint/support.html)
+- プライバシー [`common-pages/zenisprint/privacy-policy.html`](https://yaeok.github.io/zenisprint/privacy-policy.html)
+
+## 一閃 道場破り
+
+- [ゲーム紹介](common-pages/issen-kendo/index.html) ・ [公式サイト](https://yaeok.github.io/issen-kendo/)
+- [遊び方とサポート](common-pages/issen-kendo/support.html) ・ [公開ページ](https://yaeok.github.io/issen-kendo/support.html)
+- [プライバシーポリシー](common-pages/issen-kendo/privacy-policy.html) ・ [公開ページ](https://yaeok.github.io/issen-kendo/privacy-policy.html)
+- [利用規約](common-pages/issen-kendo/terms.html) ・ [公開ページ](https://yaeok.github.io/issen-kendo/terms.html)
+- [お問い合わせ](common-pages/issen-kendo/feedback.html) ・ [公開ページ](https://yaeok.github.io/issen-kendo/feedback.html)
