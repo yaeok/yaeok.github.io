@@ -148,7 +148,7 @@ section.block { padding: clamp(3rem, 8vw, 5.5rem) 0; }
 .feature ul li { margin: .2rem 0; }
 .feature ul li::marker { content: "★ "; color: var(--gold); font-size: .85em; }
 
-/* 23の航路 */
+/* 45の航路 */
 .route-system { margin: 1.4rem 0 0; font-size: 1.05rem; color: var(--ice-soft); }
 .route { list-style: none; padding: 0; margin: 1.2rem 0 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(10.5rem, 1fr)); gap: .6rem; counter-reset: planet; }
 .route li {
@@ -164,6 +164,10 @@ section.block { padding: clamp(3rem, 8vw, 5.5rem) 0; }
 }
 .route li.last { border-color: var(--gold); color: var(--gold); }
 .route li.last::before { content: "★"; background: radial-gradient(circle at 35% 30%, #fff, var(--gold) 55%, #b98420); }
+@media (max-width: 30rem) {
+  .route { grid-template-columns: 1fr 1fr; gap: .45rem; }
+  .route li { padding: .5rem .55rem; gap: .45rem; font-size: .86rem; line-height: 1.35; }
+}
 
 /* 保護者向け */
 .trust { display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: 1rem; margin-top: 1.2rem; }
