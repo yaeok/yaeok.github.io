@@ -1,5 +1,11 @@
 # yaeok.github.io
 
+## 星つぎ鉄道
+
+- [案内](common-pages/hoshitsugi/index.html) ／ [公開URL](https://yaeok.github.io/common-pages/hoshitsugi/)
+- [サポートとお問い合わせ](common-pages/hoshitsugi/support.html) ／ [公開URL](https://yaeok.github.io/common-pages/hoshitsugi/support.html)
+- [プライバシーポリシー](common-pages/hoshitsugi/privacy-policy.html) ／ [公開URL](https://yaeok.github.io/common-pages/hoshitsugi/privacy-policy.html)
+
 ## 単価ノート
 
 [アプリ案内](common-pages/tanka-note/index.html) ／ [サポート](https://yaeok.github.io/tanka-note/support.html) ／ [プライバシーポリシー](https://yaeok.github.io/tanka-note/privacy-policy.html)
