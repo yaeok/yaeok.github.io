@@ -64,6 +64,8 @@ jobs:
           done
       - name: Publish Issen at its dedicated URL
         run: cp -R common-pages/issen-kendo issen-kendo
+      - name: Publish Hoshitsugi at its dedicated URL
+        run: cp -R common-pages/hoshitsugi hoshitsugi
       - name: Upload site
         uses: actions/upload-pages-artifact@v4
         with:
