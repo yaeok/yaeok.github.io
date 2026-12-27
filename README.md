@@ -2,9 +2,9 @@
 
 ## 星つぎ鉄道
 
-- [案内](common-pages/hoshitsugi/index.html) ／ [公開URL](https://yaeok.github.io/common-pages/hoshitsugi/)
-- [サポートとお問い合わせ](common-pages/hoshitsugi/support.html) ／ [公開URL](https://yaeok.github.io/common-pages/hoshitsugi/support.html)
-- [プライバシーポリシー](common-pages/hoshitsugi/privacy-policy.html) ／ [公開URL](https://yaeok.github.io/common-pages/hoshitsugi/privacy-policy.html)
+- [案内](common-pages/hoshitsugi/index.html) ／ [公開URL](https://yaeok.github.io/hoshitsugi/)
+- [サポートとお問い合わせ](common-pages/hoshitsugi/support.html) ／ [公開URL](https://yaeok.github.io/hoshitsugi/support.html)
+- [プライバシーポリシー](common-pages/hoshitsugi/privacy-policy.html) ／ [公開URL](https://yaeok.github.io/hoshitsugi/privacy-policy.html)
 
 ## 単価ノート
 
