@@ -58,6 +58,16 @@
 - サポート: [`common-pages/otsuri-master/support.html`](https://yaeok.github.io/otsuri-master/support.html)
 - 改善要望・不具合報告: [`common-pages/otsuri-master/feedback.html`](https://yaeok.github.io/otsuri-master/feedback.html)
 
+## ナンバーテン
+
+- 入口: [`common-pages/number-ten/index.html`](https://yaeok.github.io/number-ten/)
+- プライバシーポリシー: [`common-pages/number-ten/privacy-policy.html`](https://yaeok.github.io/number-ten/privacy-policy.html)
+- 利用規約: [`common-pages/number-ten/terms.html`](https://yaeok.github.io/number-ten/terms.html)
+- サポート: [`common-pages/number-ten/support.html`](https://yaeok.github.io/number-ten/support.html)
+- 改善要望・不具合報告: [`common-pages/number-ten/feedback.html`](https://yaeok.github.io/number-ten/feedback.html)
+
+アプリの出発の画面から、サポート、プライバシーポリシー、利用規約の3ページを開きます。場所と名前を変えないでください。見出しの文字は M PLUS Rounded 1c（OFL、`fonts/OFL.txt`）を、ページで使う文字だけに絞ったものです。文字を増やしたら `pyftsubset` で作り直してください。
+
 ## アストロラッシュ
 
 - 紹介ページ（LP・マーケティングURL）　[common-pages/hirameki-orbit/index.html](https://yaeok.github.io/hirameki-orbit/index.html)

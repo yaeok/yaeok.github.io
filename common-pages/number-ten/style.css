@@ -1,0 +1,103 @@
+/* ナンバーテンの公開ページ。高速道路の標識の緑と白、ナンバープレートの黄色。 */
+@font-face{font-family:NT;src:url(fonts/mplus-rounded-1c-subset.woff2) format("woff2");font-weight:800;font-display:swap}
+*{box-sizing:border-box}
+:root{--sign:#00704a;--deep:#004d33;--gold:#ffd23f;--ink:#17201c;--paper:#fffaf0;--line:#d9d2c0;--road:#4a4453}
+html{scroll-padding-top:1.2rem}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,system-ui,sans-serif;line-height:1.85;overflow-wrap:anywhere}
+h1,h2,h3,p,ol,ul{margin:0}
+h1,h2,h3,.brand,button,.cta,.lead,.soon,b,summary{font-family:NT,"Hiragino Maru Gothic ProN",system-ui,sans-serif;font-weight:800;line-height:1.4;word-break:auto-phrase}
+h2{font-size:clamp(1.6rem,3.6vw,2.6rem)}h3{font-size:1.3rem}
+a{color:inherit;text-underline-offset:4px}
+img{max-width:100%;height:auto}
+:focus-visible{outline:4px solid #ff8f3f;outline-offset:3px}
+.skip{position:fixed;left:8px;top:-100px;z-index:4;background:#fff;padding:10px}.skip:focus{top:8px}
+.wide{width:min(1120px,90%);margin-inline:auto}
+.mast .wide,.mast nav,.brand,footer .wide,footer nav{display:flex;align-items:center}
+.mast .wide,footer .wide{justify-content:space-between}
+.mast .wide{padding:14px 0;gap:12px}
+.brand{gap:10px;font-size:1.4rem;text-decoration:none;white-space:nowrap}
+nav a{font-size:.95rem;font-weight:700;text-decoration:none}
+.mast nav{gap:clamp(16px,3vw,40px)}
+nav a:hover,nav a[aria-current]{text-decoration:underline;text-decoration-thickness:3px;text-decoration-color:var(--gold)}
+
+/* 標識 */
+.hero{padding:0 0 72px}
+.sign{background:var(--sign);color:#fff;border-radius:30px;padding:clamp(26px,4.4vw,60px);display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(26px,4vw,56px);align-items:center;box-shadow:inset 0 0 0 8px var(--sign),inset 0 0 0 12px #fff}
+.lead{font-size:1.05rem}
+.pitch h1{font-size:clamp(2.3rem,5.3vw,4.3rem);line-height:1.32;margin:14px 0 18px}
+.pitch em{font-style:normal;background:var(--gold);color:var(--ink);border-radius:.18em;padding:0 .22em .04em;margin-right:.08em}
+.pitch p{font-weight:600}
+.soon{display:inline-block;margin:24px 0 10px;background:#fff;color:var(--deep);border-radius:14px;padding:12px 24px;font-size:1.15rem}
+.pitch small{display:block;font-weight:600}
+
+/* その場で遊べる1台 */
+.demo{border-radius:22px;overflow:hidden;color:var(--ink);background:#fff}
+.road{height:clamp(210px,24vw,280px);display:grid;place-items:end center;background:linear-gradient(97deg,transparent 0 21%,#fff 21% 22.4%,transparent 22.4%),linear-gradient(-97deg,transparent 0 21%,#fff 21% 22.4%,transparent 22.4%),linear-gradient(#ffb457 0 34%,var(--road) 34%)}
+.car{width:min(76%,310px);transition:transform .9s cubic-bezier(.5,0,.9,.6),opacity .5s .4s;transform-origin:50% 100%}
+.car.gone{transform:translate(-190%,34%) scale(1.9);opacity:0}
+.car svg{display:block;width:100%}.car text{font-family:NT,system-ui,sans-serif;font-weight:800}
+.board{padding:18px 18px 20px;background:var(--gold)}
+.board p{font-size:.92rem;font-weight:700;text-align:center;min-height:1.9em;margin-bottom:10px}
+.tiles,.ops,.tools{display:flex;gap:10px;justify-content:center}
+.tiles{min-height:76px}
+button{border:0;border-radius:14px;color:var(--ink);background:#fff;cursor:pointer;flex:1;font-size:1.05rem;min-height:48px;padding:0 6px}
+.tiles button{font-size:2.2rem;max-width:104px;min-height:76px;background:#0000001c}
+.tiles button[aria-pressed=true]{background:var(--ink);color:#fff}
+.ops{margin:12px 0 10px}.ops button{font-size:1.7rem;color:var(--deep);min-height:56px}
+.ops button[aria-pressed=true]{background:#ff8f3f;color:var(--ink)}
+.tools button{background:none;box-shadow:inset 0 0 0 2px var(--ink);font-size:.95rem}
+button:active{transform:scale(.95)}
+
+/* 遊び方 */
+.play{padding-bottom:84px}.play>p,.lanes p,.rank p{font-size:1.05rem;margin-top:10px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(18px,3vw,38px);margin-top:36px}
+.steps img,.rank img{display:block;border-radius:30px;border:6px solid var(--ink);background:var(--ink)}
+.steps h3{margin:20px 0 6px}
+.lanes{background:var(--road);color:#fff;padding:68px 0 76px}
+.lanes ol{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,1fr);margin-top:34px}
+.lanes li{padding:6px clamp(14px,2.4vw,30px) 6px;border-left:6px dashed #ffffffb0}
+.lanes li:last-child{border-right:6px dashed #ffffffb0}
+.lanes li b{display:inline-block;font-size:clamp(1.8rem,3.4vw,2.7rem);line-height:1;padding:.3em .5em .36em;border-radius:.3em;margin-bottom:18px;white-space:nowrap}
+.kei b{background:var(--gold);color:var(--ink)}.sedan b{background:#fff;color:var(--sign)}.truck b{background:var(--sign);color:#fff;box-shadow:inset 0 0 0 3px #fff}
+.rank{display:grid;grid-template-columns:minmax(0,300px) 1fr;gap:clamp(28px,6vw,80px);align-items:center;padding-block:84px}
+.notice{background:#fff;border:2px solid var(--ink);border-radius:16px;padding:16px 20px;font-weight:600}
+.notice strong{display:block}.notice strong+p{margin-top:8px;font-weight:400}
+.rank figure{margin:0}.rank figcaption{font-size:.82rem;margin-top:10px;text-align:center}
+.rank .notice{margin-top:26px;font-size:.95rem}
+
+footer{background:var(--sign);color:#fff}
+footer .wide{flex-wrap:wrap;gap:20px;padding:36px 0}footer nav{flex-wrap:wrap;gap:10px 24px}footer small{flex-basis:70%}
+
+/* 文章のページ */
+.sub{padding-bottom:90px}.narrow{width:min(780px,90%);margin-inline:auto}
+.page{padding:46px 0 14px}.page h1{font-size:clamp(1.9rem,5.4vw,3.2rem);margin-bottom:12px}
+.guide h2{font-size:1.5rem;margin:44px 0 14px}
+details{background:#fff;border:2px solid var(--line);border-radius:16px;margin-bottom:12px;padding:0 20px}
+details[open]{border-color:var(--sign)}
+summary{cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:14px;padding:17px 0;font-size:1.05rem}
+summary::-webkit-details-marker{display:none}summary::after{content:"＋";color:var(--sign);font-size:1.4rem}details[open] summary::after{content:"−"}
+details>p,details>ol,details>ul{margin-bottom:16px}
+.cta{display:inline-block;background:var(--gold);border-radius:14px;padding:14px 24px;text-decoration:none;margin-top:22px}
+.cta:hover{background:#ffdc66}
+.contact{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:24px}
+.contact article{background:#fff;border:2px solid var(--line);border-radius:20px;padding:26px;display:flex;flex-direction:column;gap:14px}
+.contact h2{font-size:1.3rem}.contact article a{font-weight:700;margin-top:auto}
+.mail{margin-top:56px;max-width:740px}.mail h2{font-size:1.4rem;margin-bottom:10px}.mail p{margin-top:12px}
+.date{font-size:.9rem}
+.doc{display:grid;grid-template-columns:minmax(210px,28%) 1fr;gap:7%;align-items:start;margin-top:26px}
+.doc>nav{display:grid;gap:9px;position:sticky;top:20px;max-height:94vh;overflow:auto;background:#f1ead9;border-radius:18px;padding:22px}
+.doc>nav a{line-height:1.5}
+.doc section{padding:26px 0;border-top:2px solid var(--line);line-height:1.95}.doc h2{font-size:1.4rem;margin-bottom:12px}.doc p+p,.doc ul+p,.doc .table+p{margin-top:14px}
+.doc article a,.guide a,.mail a{color:var(--sign);font-weight:700}.doc article .cta{color:var(--ink);margin:0}
+.doc>*{min-width:0}.table{overflow-x:auto}table{border-collapse:collapse;min-width:560px;font-size:.93rem;line-height:1.7}th,td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}th{background:#f1ead9}
+
+@media(max-width:900px){.contact{grid-template-columns:1fr}.doc{grid-template-columns:1fr;gap:20px}.doc>nav{position:static}}
+@media(max-width:740px){
+.mast .wide{flex-wrap:wrap;gap:4px 14px;padding:10px 0}.brand{font-size:1.2rem}.brand img{width:36px;height:36px}.mast nav{gap:16px}.mast nav a{font-size:.88rem}
+.hero{padding-bottom:52px}.hero .wide{width:94%}.sign{grid-template-columns:1fr;border-radius:24px;padding:28px 20px;box-shadow:inset 0 0 0 5px var(--sign),inset 0 0 0 8px #fff}
+.pitch{padding:4px 6px 0}.soon{margin-top:16px}.road{height:200px}
+.steps{grid-template-columns:1fr;gap:26px}.steps article{display:grid;grid-template-columns:40% 1fr;gap:16px;align-items:center}.steps h3{margin-top:0;font-size:1.15rem}.steps img,.rank img{border-width:4px;border-radius:18px}.steps p{font-size:.95rem}
+.lanes ol{grid-template-columns:1fr;gap:14px}.lanes li,.lanes li:last-child{border:0;padding:0 0 14px;display:grid;grid-template-columns:9.4rem 1fr;gap:16px;align-items:center;border-bottom:4px dashed #ffffff70}.lanes li:last-child{border-bottom:0}.lanes li b{margin:0;text-align:center;font-size:1.9rem}.lanes p{margin-top:2px}
+.rank{grid-template-columns:1fr;padding-block:56px}.rank img{width:62%;margin:auto}
+}
+@media(prefers-reduced-motion:reduce){.car{transition:opacity .2s}.car.gone{transform:none}}

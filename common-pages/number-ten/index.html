@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#00704a">
+  <title>ナンバーテン｜車のナンバーで10を作る、暗算カーレース</title>
+  <meta name="description" content="前の車のナンバーの数字を全部使って、10を作ると追い抜けます。うしろからはライバルが接近中。その場で1台、試せます。">
+  <link rel="canonical" href="https://yaeok.github.io/number-ten/">
+  <meta property="og:title" content="ナンバーテン｜車のナンバーで10を作る、暗算カーレース">
+  <meta property="og:description" content="前の車のナンバーの数字を全部使って、10を作ると追い抜けます。うしろからはライバルが接近中。その場で1台、試せます。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://yaeok.github.io/number-ten/">
+  <meta property="og:image" content="https://yaeok.github.io/number-ten/share.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="icon.png" type="image/png">
+  <link rel="apple-touch-icon" href="icon.png">
+  <link rel="stylesheet" href="style.css?v=1">
+  <script src="play.js" defer></script>
+</head>
+<body id="top">
+<a class="skip" href="#main">本文へ</a>
+<header class="mast"><div class="wide"><a class="brand" href="./"><img src="icon.png" alt="" width="44" height="44">ナンバーテン</a>
+<nav aria-label="メイン"><a href="#play">遊び方</a><a href="support.html">サポート</a><a href="feedback.html">お問い合わせ</a></nav></div></header>
+<main id="main">
+<section class="hero"><div class="sign wide">
+  <div class="pitch">
+    <p class="lead">車のナンバーで遊ぶ、暗算カーレース</p>
+    <h1>前の車の数字で<br><em>10</em>を作って<br>追い抜け。</h1>
+    <p>足す、引く、掛ける、割る。順番は自由。<br>うしろから、ライバルが迫ってきます。</p>
+    <p class="soon">App Storeで近日公開</p>
+    <small>iPhone用　／　無料・広告あり</small>
+  </div>
+  <div class="demo" id="demo">
+    <div class="road"><div class="car" id="car">
+      <svg viewBox="0 0 400 320" role="img" aria-label="前を走る車">
+        <ellipse cx="200" cy="300" rx="176" ry="14" opacity=".28"/>
+        <rect x="46" y="240" width="60" height="62" rx="14" fill="#17201c"/><rect x="294" y="240" width="60" height="62" rx="14" fill="#17201c"/>
+        <path id="body" d="M112 14H288Q306 14 312 30L342 116Q372 118 372 150V246Q372 262 356 262H44Q28 262 28 246V150Q28 118 58 116L88 30Q94 14 112 14Z" fill="#fff6e6"/>
+        <path d="M124 34H276Q287 34 291 45L314 112H86L109 45Q113 34 124 34Z" fill="#22423a"/>
+        <rect x="42" y="150" width="46" height="54" rx="14" fill="#e8322a"/><rect x="312" y="150" width="46" height="54" rx="14" fill="#e8322a"/>
+        <rect x="20" y="236" width="360" height="36" rx="16" fill="#4d4a40"/>
+        <rect id="plate" x="104" y="138" width="192" height="104" rx="16" fill="#fff" stroke="#17201c" stroke-width="6"/>
+        <text id="number" x="200" y="211" text-anchor="middle" font-size="58">2 35</text>
+      </svg></div></div>
+    <div class="board">
+      <p id="say" role="status">数字→記号→数字の順に押そう</p>
+      <div id="tiles" class="tiles"></div>
+      <div id="ops" class="ops"></div>
+      <div class="tools"><button type="button" id="reset">最初から</button><button type="button" id="answer">答えを見る</button></div>
+      <noscript><p>「2・3・5」で10を作れますか？</p><details><summary>答えを見る</summary><p>2＋3＋5＝10</p></details></noscript>
+    </div>
+  </div>
+</div></section>
+
+<section class="play wide" id="play">
+  <h2>1台抜くまで、時間は止まっています。</h2>
+  <p>あわてなくて大丈夫。走り出してからは、燃料と、うしろの車との勝負です。</p>
+  <div class="steps">
+    <article><img src="images/calc.jpg" width="540" height="1173" loading="lazy" alt="ナンバーの数字を選んで計算している画面"><div><h3>数字を全部使って、10を作る</h3><p>前を走る3台から1台選び、ナンバーの数字を足したり掛けたり。10になった瞬間、アクセル全開で追い抜きます。</p></div></article>
+    <article><img src="images/rival.jpg" width="540" height="1173" loading="lazy" alt="バックミラーにライバルの車が大きく映った画面"><div><h3>バックミラーに、ライバル</h3><p>考えている間も、ライバルは近づいてきます。追突されると燃料が減ります。引き離せるかは、次の1台しだい。</p></div></article>
+    <article><img src="images/area.jpg" width="540" height="1173" loading="lazy" alt="サービスエリアで3つの装備から1つを選ぶ画面"><div><h3>サービスエリアで、装備を選ぶ</h3><p>4台抜くと時間が止まって一休み。「トラックは距離2倍」「×を使うと距離2倍」など、3つの中から1つ積んで、次の区間へ。</p></div></article>
+  </div>
+</section>
+
+<section class="lanes"><div class="wide">
+  <h2>近道か、安全運転か。</h2>
+  <p>むずかしい車ほど、遠くまで進めます。</p>
+  <ol>
+    <li class="kei"><b>・2 35</b><div><h3>軽</h3><p>数字は3つ。1台目は100m進みます。</p></div></li>
+    <li class="sedan"><b>12-34</b><div><h3>乗用車</h3><p>数字は4つ。1台目は300m進みます。</p></div></li>
+    <li class="truck"><b>88-64</b><div><h3>トラック</h3><p>解き方の少ない4つの数字。1台目は800m進みます。</p></div></li>
+  </ol>
+</div></section>
+
+<section class="rank wide">
+  <figure><img src="images/rank.jpg" width="540" height="1173" loading="lazy" alt="走った距離のランキングの画面"><figcaption>名前と記録は見本です</figcaption></figure>
+  <div><h2>走った距離で、全国と勝負。</h2>
+  <p>今週のランキングと、全期間のランキング。続けて抜くほど、距離は2倍、3倍とのびていきます。</p>
+  <p>参加は自由です。ニックネームを登録しなくても、ゲームは全部遊べます。</p>
+  <p class="notice">車を運転している人は、遊ばないでください。同乗している人も、運転のじゃまにならないようにお楽しみください。</p></div>
+</section>
+
+</main>
+<footer><div class="wide"><a class="brand" href="./"><img src="icon.png" alt="" width="44" height="44">ナンバーテン</a><nav aria-label="フッター"><a href="index.html" aria-current="page">トップ</a><a href="support.html">サポート</a><a href="feedback.html">お問い合わせ</a><a href="privacy-policy.html">プライバシー</a><a href="terms.html">利用規約</a></nav>
+<small>© 2026 ナンバーテン</small><a href="#top">上へ ↑</a></div></footer>
+</body></html>
